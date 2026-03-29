@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة إرشاد - منصتك القانونية الذكية</title>
+    <meta name="description" content="منصة إرشاد - بوابتك القانونية الذكية لربطك بأفضل المحامين المتخصصين في المملكة العربية السعودية">
+    <meta name="keywords" content="محاماة, استشارات قانونية, محامي, طلب محامي, منصة إرشاد, السعودية">
+    <meta property="og:title" content="منصة إرشاد - منصتك القانونية الذكية">
+    <meta property="og:description" content="بوابتك القانونية الذكية لربطك بأفضل المحامين المتخصصين">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect fill='%23c9a84c' rx='15' width='100' height='100'/%3E%3Ctext x='50' y='72' font-size='60' text-anchor='middle' fill='%230a1628'%3E⚖%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Noto+Kufi+Arabic:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-icon">
+                <i class="fas fa-balance-scale"></i>
+            </div>
+            <div class="preloader-bar">
+                <div class="preloader-bar-fill"></div>
+            </div>
+            <p class="preloader-text">منصة إرشاد</p>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="customCursor"></div>
+    <div class="custom-cursor-follower" id="customCursorFollower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <div class="logo-icon">
+                    <i class="fas fa-balance-scale"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-main">إرشاد</span>
+                    <span class="logo-sub">منصتك القانونية الذكية</span>
+                </div>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#hero" class="nav-link active" data-section="hero">الرئيسية</a></li>
+                <li><a href="#about" class="nav-link" data-section="about">من نحن</a></li>
+                <li><a href="#how-it-works" class="nav-link" data-section="how-it-works">كيف نعمل</a></li>
+                <li><a href="#services" class="nav-link" data-section="services">خدماتنا</a></li>
+                <li><a href="#trust" class="nav-link" data-section="trust">ضمانات</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">تواصل معنا</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="tel:+966500000000" class="nav-phone">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+966 50 000 0000</span>
+                </a>
+                <a href="request-lawyer.html" class="nav-cta">اطلب محامي الآن</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="القائمة">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+            <div class="hero-particles" id="heroParticles"></div>
+            <div class="hero-gradient-orb hero-orb-1"></div>
+            <div class="hero-gradient-orb hero-orb-2"></div>
+            <div class="hero-gradient-orb hero-orb-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge reveal-up">
+                <i class="fas fa-award"></i>
+                <span>محامون معتمدون – سرية تامة – استجابة سريعة</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-line reveal-up" style="--delay: 0.1s">منصة <em class="text-gold">إرشاد</em></span>
+                <span class="hero-line reveal-up" style="--delay: 0.2s">بوابتك القانونية</span>
+                <span class="hero-line reveal-up" style="--delay: 0.3s">الذكية</span>
+            </h1>
+            <p class="hero-desc reveal-up" style="--delay: 0.4s">
+                نوصلك بأفضل المحامين المتخصصين في أنحاء المملكة العربية السعودية. اختيار سليم، نتائج مضمونة.
+            </p>
+            <div class="hero-actions reveal-up" style="--delay: 0.5s">
+                <a href="request-lawyer.html" class="btn btn-primary btn-magnetic">
+                    <span>اطلب محامي الآن</span>
+                    <i class="fas fa-arrow-left"></i>
+                </a>
+                <a href="#about" class="btn btn-outline btn-magnetic">
+                    <span>تعرف علينا</span>
+                    <i class="fas fa-chevron-down"></i>
+                </a>
+            </div>
+            <div class="hero-stats reveal-up" style="--delay: 0.6s">
+                <div class="hero-stat">
+                    <div class="hero-stat-number" data-count="2500">0</div>
+                    <div class="hero-stat-label">طلب ناجح</div>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number" data-count="500">0</div>
+                    <div class="hero-stat-label">محامي معتمد</div>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <div class="hero-stat-number" data-count="98">0</div>
+                    <div class="hero-stat-label">% نسبة رضا العملاء</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>اكتشف المزيد</span>
+        </div>
+        <div class="hero-side-social">
+            <a href="#" aria-label="تويتر"><i class="fab fa-x-twitter"></i></a>
+            <a href="#" aria-label="لينكدإن"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="انستقرام"><i class="fab fa-instagram"></i></a>
+            <div class="social-line"></div>
+        </div>
+    </section>
+
+    <!-- Marquee Ticker -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span class="marquee-item"><i class="fas fa-gavel"></i> قضايا تجارية</span>
+                <span class="marquee-item"><i class="fas fa-file-contract"></i> عقود واتفاقيات</span>
+                <span class="marquee-item"><i class="fas fa-building-columns"></i> قضايا عقارية</span>
+                <span class="marquee-item"><i class="fas fa-users"></i> قضايا عمالية</span>
+                <span class="marquee-item"><i class="fas fa-shield-halved"></i> قضايا جنائية</span>
+                <span class="marquee-item"><i class="fas fa-landmark"></i> تحكيم دولي</span>
+                <span class="marquee-item"><i class="fas fa-scale-balanced"></i> قضايا أحوال شخصية</span>
+                <span class="marquee-item"><i class="fas fa-handshake"></i> تسوية نزاعات</span>
+                <span class="marquee-item"><i class="fas fa-gavel"></i> قضايا تجارية</span>
+                <span class="marquee-item"><i class="fas fa-file-contract"></i> عقود واتفاقيات</span>
+                <span class="marquee-item"><i class="fas fa-building-columns"></i> قضايا عقارية</span>
+                <span class="marquee-item"><i class="fas fa-users"></i> قضايا عمالية</span>
+                <span class="marquee-item"><i class="fas fa-shield-halved"></i> قضايا جنائية</span>
+                <span class="marquee-item"><i class="fas fa-landmark"></i> تحكيم دولي</span>
+                <span class="marquee-item"><i class="fas fa-scale-balanced"></i> قضايا أحوال شخصية</span>
+                <span class="marquee-item"><i class="fas fa-handshake"></i> تسوية نزاعات</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-visual">
+                    <div class="about-image-wrapper reveal-right">
+                        <div class="about-image-main">
+                            <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&h=800&fit=crop" alt="منصة إرشاد">
+                            <div class="about-image-overlay"></div>
+                        </div>
+                        <div class="about-image-accent">
+                            <img src="https://images.unsplash.com/photo-1505664194779-8beaceb93744?w=400&h=300&fit=crop" alt="العدالة">
+                        </div>
+                        <div class="about-experience-badge">
+                            <span class="badge-number" data-count="500">0</span>
+                            <span class="badge-text">محامٍ<br>معتمد</span>
+                        </div>
+                    </div>
+                    <div class="about-decorative-line"></div>
+                </div>
+                <div class="about-content">
+                    <div class="section-label reveal-up">
+                        <span class="label-line"></span>
+                        <span class="label-text">من نحن</span>
+                    </div>
+                    <h2 class="section-title reveal-up" style="--delay: 0.1s">
+                        من نحن <span class="text-gold">؟</span>
+                    </h2>
+                    <p class="about-text reveal-up" style="--delay: 0.2s">
+                        منصة إرشاد هي بوابتك القانونية الذكية، استمدت اسمها من دورها الأساسي في إرشادك وتوجيهك إلى أفضل المحامين المتخصصين في أنحاء المملكة العربية السعودية، لتولي الترافع والتوكيل في جميع أنواع القضايا باحترافية عالية.
+                    </p>
+                    <p class="about-text reveal-up" style="--delay: 0.3s">
+                        نؤمن في منصة إرشاد بأن لكل قضية مسارًا قانونيًا صحيحًا يبدأ بالاختيار السليم للمحامي، ولذلك نعمل على ربطك بالمحامي الأنسب بناءً على موضوع قضيتك وتخصصها الدقيق، انطلاقًا من إيماننا بأن الاختصاص هو حجر الأساس في نجاح العمل القانوني.
+                    </p>
+                    <p class="about-text reveal-up" style="--delay: 0.4s">
+                        وتهدف منصة إرشاد إلى تسهيل وصول الأفراد والمنشآت إلى خدمات قانونية موثوقة، من خلال توجيه قانوني مدروس، واختيار نخبة من المحامين المؤهلين، وتقديم تجربة قانونية قائمة على الاحترافية، السرية، والجودة، بما يضمن لعملائنا قرارات قانونية أكثر وعيًا ونتائج أفضل.
+                    </p>
+                    <a href="request-lawyer.html" class="btn btn-primary reveal-up" style="--delay: 0.5s">
+                        <span>اطلب محامي الآن</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header center">
+                <div class="section-label reveal-up">
+                    <span class="label-line"></span>
+                    <span class="label-text">خطوات بسيطة</span>
+                    <span class="label-line"></span>
+                </div>
+                <h2 class="section-title reveal-up" style="--delay: 0.1s">
+                    كيف <span class="text-gold">تعمل المنصة</span>؟
+                </h2>
+                <p class="section-desc reveal-up" style="--delay: 0.2s">
+                    ثلاث خطوات بسيطة تفصلك عن أفضل محامٍ متخصص في قضيتك
+                </p>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card reveal-up" style="--delay: 0s">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3 class="step-title">اختر نوع القضية</h3>
+                    <p class="step-desc">حدد نوع قضيتك من قائمة التخصصات القانونية المتاحة بدقة</p>
+                </div>
+                <div class="step-arrow reveal-up" style="--delay: 0.1s">
+                    <i class="fas fa-arrow-left"></i>
+                </div>
+                <div class="step-card reveal-up" style="--delay: 0.2s">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <h3 class="step-title">حدد موقعك</h3>
+                    <p class="step-desc">اختر مدينتك أو منطقتك لنربطك بمحامٍ متخصص في منطقتك</p>
+                </div>
+                <div class="step-arrow reveal-up" style="--delay: 0.3s">
+                    <i class="fas fa-arrow-left"></i>
+                </div>
+                <div class="step-card reveal-up" style="--delay: 0.4s">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3 class="step-title">احصل على المحامي</h3>
+                    <p class="step-desc">سيتواصل معك المحامي المناسب لقضيتك في أسرع وقت</p>
+                </div>
+            </div>
+            <div class="steps-cta reveal-up" style="--delay: 0.5s">
+                <a href="request-lawyer.html" class="btn btn-primary btn-large">
+                    <span>ابدأ الآن</span>
+                    <i class="fas fa-arrow-left"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Bar -->
+    <section class="stats-bar" id="statsBar">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card reveal-up" style="--delay: 0s">
+                    <div class="stat-icon"><i class="fas fa-briefcase"></i></div>
+                    <div class="stat-number" data-count="2500">0</div>
+                    <div class="stat-label">طلب ناجح</div>
+                </div>
+                <div class="stat-card reveal-up" style="--delay: 0.1s">
+                    <div class="stat-icon"><i class="fas fa-users"></i></div>
+                    <div class="stat-number" data-count="500">0</div>
+                    <div class="stat-label">محامٍ معتمد</div>
+                </div>
+                <div class="stat-card reveal-up" style="--delay: 0.2s">
+                    <div class="stat-icon"><i class="fas fa-smile"></i></div>
+                    <div class="stat-number" data-count="98">0</div>
+                    <div class="stat-label">% رضا العملاء</div>
+                </div>
+                <div class="stat-card reveal-up" style="--delay: 0.3s">
+                    <div class="stat-icon"><i class="fas fa-clock"></i></div>
+                    <div class="stat-number" data-count="24">0</div>
+                    <div class="stat-label">ساعة استجابة</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header center">
+                <div class="section-label reveal-up">
+                    <span class="label-line"></span>
+                    <span class="label-text">تخصصاتنا</span>
+                    <span class="label-line"></span>
+                </div>
+                <h2 class="section-title reveal-up" style="--delay: 0.1s">
+                    القضايا <span class="text-gold">التي نغطيها</span>
+                </h2>
+                <p class="section-desc reveal-up" style="--delay: 0.2s">
+                    نربطك بمحامين متخصصين في جميع أنواع القضايا القانونية
+                </p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card reveal-up" style="--delay: 0s">
+                    <div class="service-card-bg"></div>
+                    <div class="service-number">01</div>
+                    <div class="service-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <h3 class="service-title">القضايا التجارية</h3>
+                    <p class="service-desc">محامون متخصصون في النزاعات التجارية وحماية المصالح التجارية</p>
+                    <a href="request-lawyer.html" class="service-link">
+                        <span>اطلب محامي</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                <div class="service-card reveal-up" style="--delay: 0.1s">
+                    <div class="service-card-bg"></div>
+                    <div class="service-number">02</div>
+                    <div class="service-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h3 class="service-title">العقود والاتفاقيات</h3>
+                    <p class="service-desc">صياغة ومراجعة العقود بما يضمن حماية حقوقك</p>
+                    <a href="request-lawyer.html" class="service-link">
+                        <span>اطلب محامي</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                <div class="service-card reveal-up" style="--delay: 0.2s">
+                    <div class="service-card-bg"></div>
+                    <div class="service-number">03</div>
+                    <div class="service-icon">
+                        <i class="fas fa-building-columns"></i>
+                    </div>
+                    <h3 class="service-title">القضايا العقارية</h3>
+                    <p class="service-desc">خبراء في النزاعات العقارية والتملك والتطوير العقاري</p>
+                    <a href="request-lawyer.html" class="service-link">
+                        <span>اطلب محامي</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                <div class="service-card reveal-up" style="--delay: 0s">
+                    <div class="service-card-bg"></div>
+                    <div class="service-number">04</div>
+                    <div class="service-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="service-title">القضايا العمالية</h3>
+                    <p class="service-desc">حماية حقوق العمال وأصحاب العمل وتسوية النزاعات</p>
+                    <a href="request-lawyer.html" class="service-link">
+                        <span>اطلب محامي</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                <div class="service-card reveal-up" style="--delay: 0.1s">
+                    <div class="service-card-bg"></div>
+                    <div class="service-number">05</div>
+                    <div class="service-icon">
+                        <i class="fas fa-shield-halved"></i>
+                    </div>
+                    <h3 class="service-title">القضايا الجنائية</h3>
+                    <p class="service-desc">دفاع قوي في جميع أنواع القضايا الجنائية</p>
+                    <a href="request-lawyer.html" class="service-link">
+                        <span>اطلب محامي</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+                <div class="service-card reveal-up" style="--delay: 0.2s">
+                    <div class="service-card-bg"></div>
+                    <div class="service-number">06</div>
+                    <div class="service-icon">
+                        <i class="fas fa-landmark"></i>
+                    </div>
+                    <h3 class="service-title">التحكيم الدولي</h3>
+                    <p class="service-desc">تمثيل في قضايا التحكيم الدولي والنزاعات العابرة للحدود</p>
+                    <a href="request-lawyer.html" class="service-link">
+                        <span>اطلب محامي</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-bg">
+            <div class="cta-overlay"></div>
+        </div>
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title reveal-up">
+                    هل تحتاج <span class="text-gold">لمحامٍ متخصص</span>؟
+                </h2>
+                <p class="cta-desc reveal-up" style="--delay: 0.1s">
+                    فريقنا من المحامين المعتمدين جاهز لمساعدتك. املأ النموذج الآن واحصل على استشارة مخصصة.
+                </p>
+                <div class="cta-actions reveal-up" style="--delay: 0.2s">
+                    <a href="request-lawyer.html" class="btn btn-primary btn-large">
+                        <span>اطلب محامي الآن</span>
+                        <i class="fas fa-arrow-left"></i>
+                    </a>
+                    <a href="tel:+966500000000" class="btn btn-outline-light btn-large">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>اتصل بنا</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="trust" id="trust">
+        <div class="container">
+            <div class="section-header center">
+                <div class="section-label reveal-up">
+                    <span class="label-line"></span>
+                    <span class="label-text">لماذا نحن</span>
+                    <span class="label-line"></span>
+                </div>
+                <h2 class="section-title reveal-up" style="--delay: 0.1s">
+                    ضمانات <span class="text-gold">منصة إرشاد</span>
+                </h2>
+                <p class="section-desc reveal-up" style="--delay: 0.2s">
+                    نضمن لك تجربة قانونية آمنة وموثوقة مع أفضل المحامين
+                </p>
+            </div>
+            <div class="trust-grid">
+                <div class="trust-card reveal-up" style="--delay: 0s">
+                    <div class="trust-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>محامون معتمدون</h3>
+                    <p>جميع المحامين على منصتنا مرخصون ومعتمدون من الجهات المختصة</p>
+                </div>
+                <div class="trust-card reveal-up" style="--delay: 0.1s">
+                    <div class="trust-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3>سرية تامة</h3>
+                    <p>نضمن حماية كاملة لبياناتك ومعلومات قضيتك بأعلى معايير الأمان</p>
+                </div>
+                <div class="trust-card reveal-up" style="--delay: 0.2s">
+                    <div class="trust-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>سرعة الاستجابة</h3>
+                    <p>نربطك بالمحامي المناسب في غضون 24 ساعة من تقديم طلبك</p>
+                </div>
+                <div class="trust-card reveal-up" style="--delay: 0.3s">
+                    <div class="trust-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>جودة مضمونة</h3>
+                    <p>نختار المحامين بعناية فائقة بناءً على خبرتهم ونتائجهم</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header center">
+                <div class="section-label reveal-up">
+                    <span class="label-line"></span>
+                    <span class="label-text">آراء العملاء</span>
+                    <span class="label-line"></span>
+                </div>
+                <h2 class="section-title reveal-up" style="--delay: 0.1s">
+                    ماذا يقول <span class="text-gold">عملاؤنا</span> عنا
+                </h2>
+            </div>
+            <div class="testimonials-slider" id="testimonialsSlider">
+                <div class="testimonials-track">
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote"><i class="fas fa-quote-right"></i></div>
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">تجربة رائعة مع منصة إرشاد. تم ربطي بمحامٍ متخصص في قضيتي التجارية خلال ساعات فقط. المحامي كان محترفاً للغاية وتمكن من حل قضيتي بنجاح.</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">
+                                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&h=100&fit=crop" alt="">
+                            </div>
+                            <div class="testimonial-info">
+                                <h4>سعود المالكي</h4>
+                                <span>رجل أعمال</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote"><i class="fas fa-quote-right"></i></div>
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">منصة رائعة وخدمة ممتازة. أحببت سرعة الاستجابة والاحترافية في التعامل. المحامي الذي تم تخصيصه لي كان على دراية كاملة بقضيتي العقارية.</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">
+                                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop" alt="">
+                            </div>
+                            <div class="testimonial-info">
+                                <h4>فهد العتيبي</h4>
+                                <span>مستثمر عقاري</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-quote"><i class="fas fa-quote-right"></i></div>
+                        <div class="testimonial-stars">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">كانت قضيتي معقدة ولم أجد محامٍ مناسباً حتى تعرفت على منصة إرشاد. الحمد لله تم حل القضية بنجاح. شكراً لفريق إرشاد على جهودهم.</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">
+                                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop" alt="">
+                            </div>
+                            <div class="testimonial-info">
+                                <h4>ناصر القحطاني</h4>
+                                <span>مدير شركة</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonials-controls">
+                    <button class="slider-btn slider-prev" aria-label="السابق"><i class="fas fa-arrow-right"></i></button>
+                    <div class="slider-dots" id="sliderDots"></div>
+                    <button class="slider-btn slider-next" aria-label="التالي"><i class="fas fa-arrow-left"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="section-label reveal-up">
+                        <span class="label-line"></span>
+                        <span class="label-text">تواصل معنا</span>
+                    </div>
+                    <h2 class="section-title reveal-up" style="--delay: 0.1s">
+                        هل لديك <span class="text-gold">استفسار</span>؟
+                    </h2>
+                    <p class="contact-desc reveal-up" style="--delay: 0.2s">
+                        فريق منصة إرشاد جاهز للإجابة على جميع استفساراتك ومساعدتك في الحصول على المحامي المناسب.
+                    </p>
+                    <div class="contact-details reveal-up" style="--delay: 0.3s">
+                        <div class="contact-detail-item">
+                            <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div class="contact-text">
+                                <h4>الهاتف</h4>
+                                <p dir="ltr">+966 50 000 0000</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-text">
+                                <h4>البريد الإلكتروني</h4>
+                                <p>info@ershad.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                            <div class="contact-text">
+                                <h4>ساعات العمل</h4>
+                                <p>على مدار الساعة – 7 أيام في الأسبوع</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper reveal-left" style="--delay: 0.2s">
+                    <form class="contact-form" id="contactForm">
+                        <h3 class="form-title">تواصل معنا</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contactName">الاسم الكامل</label>
+                                <input type="text" id="contactName" name="name" placeholder="أدخل اسمك الكامل" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactPhone">رقم الهاتف</label>
+                                <input type="tel" id="contactPhone" name="phone" placeholder="05X XXX XXXX" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactEmail">البريد الإلكتروني</label>
+                            <input type="email" id="contactEmail" name="email" placeholder="example@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="contactMessage">رسالتك</label>
+                            <textarea id="contactMessage" name="message" rows="4" placeholder="اكتب رسالتك هنا..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>إرسال الرسالة</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col footer-about">
+                        <div class="footer-logo">
+                            <div class="logo-icon"><i class="fas fa-balance-scale"></i></div>
+                            <div class="logo-text">
+                                <span class="logo-main">إرشاد</span>
+                                <span class="logo-sub">منصتك القانونية الذكية</span>
+                            </div>
+                        </div>
+                        <p>منصة إرشاد - بوابتك القانونية الذكية لربطك بأفضل المحامين المتخصصين في المملكة العربية السعودية.</p>
+                        <div class="footer-social">
+                            <a href="#" aria-label="تويتر"><i class="fab fa-x-twitter"></i></a>
+                            <a href="#" aria-label="لينكدإن"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="انستقرام"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="واتساب"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h4>روابط سريعة</h4>
+                        <ul>
+                            <li><a href="#hero">الرئيسية</a></li>
+                            <li><a href="#about">من نحن</a></li>
+                            <li><a href="#how-it-works">كيف نعمل</a></li>
+                            <li><a href="#services">خدماتنا</a></li>
+                            <li><a href="#contact">تواصل معنا</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>تخصصات القضايا</h4>
+                        <ul>
+                            <li><a href="request-lawyer.html">القضايا التجارية</a></li>
+                            <li><a href="request-lawyer.html">القضايا العقارية</a></li>
+                            <li><a href="request-lawyer.html">القضايا العمالية</a></li>
+                            <li><a href="request-lawyer.html">القضايا الجنائية</a></li>
+                            <li><a href="request-lawyer.html">قضايا الأحوال الشخصية</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>تواصل معنا</h4>
+                        <ul class="footer-contact">
+                            <li>
+                                <i class="fas fa-phone-alt"></i>
+                                <span dir="ltr">+966 50 000 0000</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i>
+                                <span>info@ershad.com</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-clock"></i>
+                                <span>على مدار الساعة</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 منصة إرشاد. جميع الحقوق محفوظة.</p>
+                    <div class="footer-bottom-links">
+                        <a href="#">سياسة الخصوصية</a>
+                        <a href="#">الشروط والأحكام</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/966500000000" class="whatsapp-float" target="_blank" aria-label="تواصل واتساب">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="العودة للأعلى">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

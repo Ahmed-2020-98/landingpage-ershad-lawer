@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اطلب محامي - منصة إرشاد</title>
+    <meta name="description" content="اطلب محامي متخصص في منصة إرشاد - نربطك بأفضل المحامين في المملكة العربية السعودية">
+    <meta name="keywords" content="طلب محامي, محاماة, استشارات قانونية, منصة إرشاد">
+    <meta property="og:title" content="اطلب محامي - منصة إرشاد">
+    <meta property="og:description" content="نربطك بأفضل المحامين المتخصصين في المملكة العربية السعودية">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect fill='%23c9a84c' rx='15' width='100' height='100'/%3E%3Ctext x='50' y='72' font-size='60' text-anchor='middle' fill='%230a1628'%3E⚖%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/form.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Noto+Kufi+Arabic:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-icon">
+                <i class="fas fa-balance-scale"></i>
+            </div>
+            <div class="preloader-bar">
+                <div class="preloader-bar-fill"></div>
+            </div>
+            <p class="preloader-text">منصة إرشاد</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">
+                    <i class="fas fa-balance-scale"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-main">إرشاد</span>
+                    <span class="logo-sub">منصتك القانونية الذكية</span>
+                </div>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">الرئيسية</a></li>
+                <li><a href="index.html#about" class="nav-link">من نحن</a></li>
+                <li><a href="index.html#how-it-works" class="nav-link">كيف نعمل</a></li>
+                <li><a href="index.html#services" class="nav-link">خدماتنا</a></li>
+                <li><a href="index.html#trust" class="nav-link">ضمانات</a></li>
+                <li><a href="index.html#contact" class="nav-link">تواصل معنا</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="tel:+966500000000" class="nav-phone">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+966 50 000 0000</span>
+                </a>
+                <a href="request-lawyer.html" class="nav-cta active">اطلب محامي الآن</a>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="القائمة">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Form Section -->
+    <section class="form-section" id="formSection">
+        <div class="form-bg">
+            <div class="form-gradient-orb form-orb-1"></div>
+            <div class="form-gradient-orb form-orb-2"></div>
+        </div>
+        <div class="container">
+            <div class="form-wrapper">
+                <div class="form-header reveal-up">
+                    <div class="section-label center">
+                        <span class="label-line"></span>
+                        <span class="label-text">طلب محامٍ</span>
+                        <span class="label-line"></span>
+                    </div>
+                    <h1 class="form-title">
+                        اطلب <span class="text-gold">محاميك</span> الآن
+                    </h1>
+                    <p class="form-subtitle">
+                        املأ البيانات التالية وسنقوم بربطك بأفضل المحامين المتخصصين
+                    </p>
+                </div>
+
+                <!-- Progress Bar -->
+                <div class="progress-container reveal-up" style="--delay: 0.1s">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <div class="progress-steps">
+                        <div class="progress-step active" data-step="1">
+                            <div class="step-circle">1</div>
+                            <span class="step-label">نوع القضية</span>
+                        </div>
+                        <div class="progress-step" data-step="2">
+                            <div class="step-circle">2</div>
+                            <span class="step-label">المكان</span>
+                        </div>
+                        <div class="progress-step" data-step="3">
+                            <div class="step-circle">3</div>
+                            <span class="step-label">التواصل</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Multi-Step Form -->
+                <form class="multi-step-form" id="lawyerRequestForm">
+                    <!-- Step 1: نوع القضية -->
+                    <div class="form-step active" data-step="1">
+                        <div class="step-content">
+                            <h3 class="step-title">اختر نوع القضية</h3>
+                            <p class="step-description">حدد نوع قضيتك من التخصصات القانونية التالية</p>
+                            
+                            <div class="case-types-grid">
+                                <label class="case-type-card">
+                                    <input type="radio" name="caseType" value="criminal" required>
+                                    <div class="case-type-content">
+                                        <div class="case-type-icon">
+                                            <i class="fas fa-gavel"></i>
+                                        </div>
+                                        <span class="case-type-name">القضايا الجنائية</span>
+                                    </div>
+                                </label>
+                                
+                                <label class="case-type-card">
+                                    <input type="radio" name="caseType" value="civil">
+                                    <div class="case-type-content">
+                                        <div class="case-type-icon">
+                                            <i class="fas fa-balance-scale"></i>
+                                        </div>
+                                        <span class="case-type-name">القضايا المدنية</span>
+                                    </div>
+                                </label>
+                                
+                                <label class="case-type-card">
+                                    <input type="radio" name="caseType" value="family">
+                                    <div class="case-type-content">
+                                        <div class="case-type-icon">
+                                            <i class="fas fa-users"></i>
+                                        </div>
+                                        <span class="case-type-name">الأحوال الشخصية</span>
+                                    </div>
+                                </label>
+                                
+                                <label class="case-type-card">
+                                    <input type="radio" name="caseType" value="administrative">
+                                    <div class="case-type-content">
+                                        <div class="case-type-icon">
+                                            <i class="fas fa-landmark"></i>
+                                        </div>
+                                        <span class="case-type-name">القضايا الإدارية</span>
+                                    </div>
+                                </label>
+                                
+                                <label class="case-type-card">
+                                    <input type="radio" name="caseType" value="labor">
+                                    <div class="case-type-content">
+                                        <div class="case-type-icon">
+                                            <i class="fas fa-briefcase"></i>
+                                        </div>
+                                        <span class="case-type-name">القضايا العمالية</span>
+                                    </div>
+                                </label>
+                                
+                                <label class="case-type-card">
+                                    <input type="radio" name="caseType" value="commercial">
+                                    <div class="case-type-content">
+                                        <div class="case-type-icon">
+                                            <i class="fas fa-handshake"></i>
+                                        </div>
+                                        <span class="case-type-name">القضايا التجارية</span>
+                                    </div>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-navigation">
+                            <button type="button" class="btn btn-primary btn-next" onclick="nextStep()">
+                                <span>التالي</span>
+                                <i class="fas fa-arrow-left"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: المكان -->
+                    <div class="form-step" data-step="2">
+                        <div class="step-content">
+                            <h3 class="step-title">حدد موقعك</h3>
+                            <p class="step-description">اختر المدينة أو المنطقة لنربطك بمحامٍ متخصص في منطقتك</p>
+                            
+                            <div class="form-group">
+                                <label for="city">المدينة / المنطقة</label>
+                                <select id="city" name="city" required>
+                                    <option value="" disabled selected>اختر المدينة</option>
+                                    <option value="riyadh">الرياض</option>
+                                    <option value="jeddah">جدة</option>
+                                    <option value="makkah">مكة المكرمة</option>
+                                    <option value="madinah">المدينة المنورة</option>
+                                    <option value="dammam">الدمام</option>
+                                    <option value="khobar">الخبر</option>
+                                    <option value="taif">الطائف</option>
+                                    <option value="tabuk">تبوك</option>
+                                    <option value="qassim">القصيم</option>
+                                    <option value="abha">أبها</option>
+                                    <option value="other">أخرى</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="district">الحي (اختياري)</label>
+                                <input type="text" id="district" name="district" placeholder="أدخل اسم الحي">
+                            </div>
+                        </div>
+                        
+                        <div class="form-navigation">
+                            <button type="button" class="btn btn-outline btn-prev" onclick="prevStep()">
+                                <i class="fas fa-arrow-right"></i>
+                                <span>رجوع</span>
+                            </button>
+                            <button type="button" class="btn btn-primary btn-next" onclick="nextStep()">
+                                <span>التالي</span>
+                                <i class="fas fa-arrow-left"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: وصف القضية + تحديد موعد -->
+                    <div class="form-step" data-step="3">
+                        <div class="step-content">
+                            <h3 class="step-title">تفاصيل القضية</h3>
+                            <p class="step-description">أخبرنا بتفاصيل قضيتك واختر موعداً مناسباً للتواصل</p>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="clientName">الاسم الكامل</label>
+                                    <input type="text" id="clientName" name="clientName" placeholder="أدخل اسمك الكامل" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="clientPhone">رقم الجوال</label>
+                                    <input type="tel" id="clientPhone" name="clientPhone" placeholder="05X XXX XXXX" required>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="caseDescription">وصف مختصر للحالة</label>
+                                <textarea id="caseDescription" name="caseDescription" rows="4" placeholder="اكتب وصفاً مختصراً لقضيتك..." required></textarea>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="appointmentDate">تاريخ التواصل المفضل</label>
+                                    <input type="date" id="appointmentDate" name="appointmentDate" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="appointmentTime">وقت التواصل المفضل</label>
+                                    <select id="appointmentTime" name="appointmentTime" required>
+                                        <option value="" disabled selected>اختر الوقت</option>
+                                        <option value="morning">صباحاً (8:00 ص - 12:00 م)</option>
+                                        <option value="afternoon">بعد الظهر (12:00 م - 4:00 م)</option>
+                                        <option value="evening">مساءاً (4:00 م - 8:00 م)</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="form-navigation">
+                            <button type="button" class="btn btn-outline btn-prev" onclick="prevStep()">
+                                <i class="fas fa-arrow-right"></i>
+                                <span>رجوع</span>
+                            </button>
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span>إرسال الطلب</span>
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Success Message -->
+                    <div class="form-step form-success" data-step="success">
+                        <div class="success-content">
+                            <div class="success-icon">
+                                <i class="fas fa-check-circle"></i>
+                            </div>
+                            <h3 class="success-title">تم إرسال طلبك بنجاح!</h3>
+                            <p class="success-message">
+                                شكراً لك! سنتواصل معك في أقرب وقت لربطك بأفضل المحامين المتخصصين في قضيتك.
+                            </p>
+                            <div class="success-details">
+                                <p>رقم طلبك: <strong id="requestNumber">#ERS-2026-0001</strong></p>
+                            </div>
+                            <a href="index.html" class="btn btn-primary">
+                                <span>العودة للرئيسية</span>
+                                <i class="fas fa-home"></i>
+                            </a>
+                        </div>
+                    </div>
+                </form>
+
+                <!-- Trust Badges -->
+                <div class="form-trust-badges reveal-up" style="--delay: 0.3s">
+                    <div class="trust-badge">
+                        <i class="fas fa-shield-alt"></i>
+                        <span>بيانات آمنة</span>
+                    </div>
+                    <div class="trust-badge">
+                        <i class="fas fa-user-shield"></i>
+                        <span>سرية تامة</span>
+                    </div>
+                    <div class="trust-badge">
+                        <i class="fas fa-clock"></i>
+                        <span>استجابة خلال 24 ساعة</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col footer-about">
+                        <div class="footer-logo">
+                            <div class="logo-icon"><i class="fas fa-balance-scale"></i></div>
+                            <div class="logo-text">
+                                <span class="logo-main">إرشاد</span>
+                                <span class="logo-sub">منصتك القانونية الذكية</span>
+                            </div>
+                        </div>
+                        <p>منصة إرشاد - بوابتك القانونية الذكية لربطك بأفضل المحامين المتخصصين في المملكة العربية السعودية.</p>
+                        <div class="footer-social">
+                            <a href="#" aria-label="تويتر"><i class="fab fa-x-twitter"></i></a>
+                            <a href="#" aria-label="لينكدإن"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="انستقرام"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="واتساب"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h4>روابط سريعة</h4>
+                        <ul>
+                            <li><a href="index.html">الرئيسية</a></li>
+                            <li><a href="index.html#about">من نحن</a></li>
+                            <li><a href="index.html#how-it-works">كيف نعمل</a></li>
+                            <li><a href="index.html#services">خدماتنا</a></li>
+                            <li><a href="index.html#contact">تواصل معنا</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>تخصصات القضايا</h4>
+                        <ul>
+                            <li><a href="#">القضايا التجارية</a></li>
+                            <li><a href="#">القضايا العقارية</a></li>
+                            <li><a href="#">القضايا العمالية</a></li>
+                            <li><a href="#">القضايا الجنائية</a></li>
+                            <li><a href="#">قضايا الأحوال الشخصية</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>تواصل معنا</h4>
+                        <ul class="footer-contact">
+                            <li>
+                                <i class="fas fa-phone-alt"></i>
+                                <span dir="ltr">+966 50 000 0000</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-envelope"></i>
+                                <span>info@ershad.com</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-clock"></i>
+                                <span>على مدار الساعة</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2026 منصة إرشاد. جميع الحقوق محفوظة.</p>
+                    <div class="footer-bottom-links">
+                        <a href="#">سياسة الخصوصية</a>
+                        <a href="#">الشروط والأحكام</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/966500000000" class="whatsapp-float" target="_blank" aria-label="تواصل واتساب">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop" aria-label="العودة للأعلى">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="js/main.js"></script>
+    <script src="js/form.js"></script>
+</body>
+</html>
